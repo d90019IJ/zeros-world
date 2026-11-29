@@ -42,7 +42,7 @@
     const anchor = event.target?.closest?.("a[data-social-platform][data-link-location]");
     if (!anchor || anchor.getAttribute("aria-disabled") === "true") return;
     const platform = anchor.dataset.socialPlatform;
-    if (!Object.hasOwn(socialHosts, platform) || anchor.dataset.linkLocation !== "home_connect") return;
+    if (!Object.hasOwn(socialHosts, platform) || !["home_connect", "quiz_result_connect"].includes(anchor.dataset.linkLocation)) return;
     try {
       const destination = new URL(anchor.href);
       const allowedHost = socialHosts[platform].some(host =>
@@ -54,7 +54,7 @@
         social_platform: platform,
         // Origin only: no profile handles, LINE IDs, queries, fragments or credentials.
         link_url: destination.origin + "/",
-        link_location: "home_connect",
+        link_location: anchor.dataset.linkLocation,
         page_location: location.origin + location.pathname
       });
     } catch {
