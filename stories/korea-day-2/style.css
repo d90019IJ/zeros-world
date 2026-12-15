@@ -17,3 +17,6 @@ footer{text-align:center;margin-top:40px;padding:35px 20px 22px;background:#ecee
 
 /* Landscape travel covers */
 .hero .cover img{height:auto;aspect-ratio:4/3;object-position:center;}
+
+/* Keep filtered photo rows filled without empty columns. */
+.photo-row.single-photo{display:flex}.photo-row.single-photo figure{flex:1 1 100%}.photo-row.single-photo:has(>figure.portrait){max-width:520px;margin-inline:auto}

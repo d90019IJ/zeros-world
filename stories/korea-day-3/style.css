@@ -20,3 +20,6 @@ footer{text-align:center;margin-top:40px;padding:35px 20px 22px;background:#ecee
 
 /* Day 3: compact photo essays with natural image proportions. */
 :root{--sage:#607354}.cover figcaption{line-height:1.5}h1 .smile{font-size:.62em;white-space:nowrap}.photo-row.end-frame{max-width:420px;margin-inline:auto}.photo-row.end-frame img{max-height:660px;object-fit:contain}.chapter-block.photo-only{margin-top:16px}.sources{max-width:730px;margin:16px auto 0;padding:0}.chapter{padding-bottom:24px}.skip-link{position:absolute;left:16px;top:-100px;padding:8px 16px;background:var(--paper);z-index:10}.skip-link:focus{top:10px}.photo-dialog button{min-height:44px}.photo-dialog form{margin:0}.photo-dialog img{max-height:72vh}@media(max-width:700px){.chapter{padding-bottom:18px}.hero .cover img{aspect-ratio:4/3}.photo-row.end-frame{max-width:340px}.sources{font-size:11px}.draft{max-width:150px;text-align:center}.chapter-heading h2{font-size:24px}}
+
+/* Keep filtered photo rows filled without empty columns. */
+.photo-row.single-photo{display:flex}.photo-row.single-photo figure{flex:1 1 100%}.photo-row.single-photo:has(>figure.portrait){max-width:520px;margin-inline:auto}

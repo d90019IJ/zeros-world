@@ -10,3 +10,6 @@ h1,h2{font-weight:700;letter-spacing:.02em}h1 span{font-style:normal;transform:n
 
 /* Landscape travel covers */
 .hero .cover img{height:auto;aspect-ratio:4/3;object-position:center;}
+
+/* Keep filtered photo rows filled without empty columns. */
+.gallery.single-photo{grid-template-columns:minmax(0,1fr)}.gallery.single-photo figure{grid-column:1/-1}.gallery.single-photo img{width:100%;height:auto;max-height:none}
